@@ -7,5 +7,3 @@
 [[Classes Explained]]
 
 [[Enemy List]]
-
-[[Summary]]
