@@ -18,8 +18,8 @@
 - Levels
 - Menu
 - Game over screen
-- Refactor code (Physics engine either renamed to game engine)
-- Game engine class is useless garbage
+- Refactor code (Physics engine either renamed to game engine or game engine made useful)
+- Game engine class is useless garbage either erase or change to something useful
 
 ### Long term:
 
@@ -28,3 +28,5 @@
 - More complex bosses
 - Power-ups
 - Different playable ships (at least 3)
+- Add cool textures to enemies and ships (maybe)
+- Add background
