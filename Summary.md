@@ -9,7 +9,7 @@
 
 ## Known issues:
 
-- Bullets may kill two enemies
+- Bullets may kill two enemies. (Probably going to leave it in game)
 
 ## Goals:
 
